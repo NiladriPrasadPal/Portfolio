@@ -1,15 +1,67 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.button-group {
+    display: flex;
+    gap: 12px;
+    margin-top: clamp(2.5rem, 5vw, 4rem);
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.cta-button {
+    padding: 10px 24px;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    border: 1px solid rgb(178, 178, 178);
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.cta-button.primary {
+    background-color: black;
+    color: white;
+    border-color: black;
+}
+
+.cta-button.primary:hover {
+    background-color: #333;
+    border-color: #333;
+}
+
+.cta-button.secondary {
+    background-color: transparent;
+    color: black;
+}
+
+.cta-button.secondary:hover {
+    background-color: black;
+    color: white;
+    border-color: black;
+}
+
+.cta-button:hover {
+    background-color: black;
+    color: white;
+    border-color: black;
+}
+
 .container {
     display: flex;
     justify-content: center;
     align-items: center;
     margin: 11px;
+    width: 100vw;
 }
 
 .page {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 94vh;
+    height: 89vh;
 }
 
 .nav {
@@ -39,6 +91,19 @@
 }
 
 .heading {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1.1;
+    align-items: center;
+}
+
+.sub-heading {
+    font-size: 5vw;
+}
+
+.name-line {
+    display: block;
+    font-size: 15vw;
     font-weight: 600;
-    font-size: 90px;
 }
