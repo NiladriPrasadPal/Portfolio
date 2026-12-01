@@ -1,0 +1,44 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 11px;
+}
+
+.page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 94vh;
+}
+
+.nav {
+    display: flex;
+    color: black;
+    border: 1px rgb(178, 178, 178) solid;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 6px;
+    width: 80vw;
+    max-width: 50rem;
+    font-size: 15px;
+    height: 6vh;
+    min-height: 30px;
+}
+
+.special {
+    font-family: "Instrument Serif", serif;
+    font-style: italic;
+    font-size: 20px;
+}
+
+.text {
+    font-family: "Inter", sans-serif;
+    font-weight: 300;
+    font-size: 13px;
+}
+
+.heading {
+    font-weight: 600;
+    font-size: 90px;
+}
