@@ -107,3 +107,248 @@ html {
     font-size: 15vw;
     font-weight: 600;
 }
+
+.projects-section {
+    display: flex;
+    justify-content: center;
+    padding: 80px 20px;
+    font-family: "Inter", sans-serif;
+}
+
+.projects-wrapper {
+    width: 80vw;
+    max-width: 50rem;
+}
+
+.section-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 600;
+    margin-bottom: 32px;
+    color: black;
+}
+
+.special-heading {
+    font-family: "Instrument Serif", serif;
+    font-style: italic;
+    font-weight: 400;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 24px;
+    border: 1px solid rgb(178, 178, 178);
+    border-radius: 6px;
+    transition: transform 0.2s ease, border-color 0.2 ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    border-color: black;
+}
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.project-number {
+    font-family: "Instrument Serif", serif;
+    font-style: italic;
+    font-size: 20px;
+    color: rgb(115, 115, 115);
+}
+
+.project-link {
+    font-size: 13px;
+    font-weight: 400;
+    color: black;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s ease;
+}
+
+.project-link:hover {
+    border-bottom-color: black;
+}
+
+.project-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: black;
+}
+
+.project-desc {
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.5;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag {
+    font-size: 12px;
+    font-weight: 400;
+    padding: 1px solid rgb(210, 210, 210);
+    border-radius: 4px;
+    color: #333;
+}
+
+.about-section {
+    display: flex;
+    justify-content: center;
+    padding: 80px 20px;
+    font-family: "Inter", sans-serif;
+}
+
+.section-wrapper {
+    width: 80vw;
+    max-width: 50rem;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1.5fr, 1fr;
+    gap: 40px;
+    padding: 28px;
+    border: 1px solid rgb(178, 178, 178);
+    border-radius: 6px;
+}
+
+.about-bio {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.6;
+    color: #333;
+}
+
+.skill-heading {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 14px;
+    color: black;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.contact-section {
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    color: white;
+    padding: 80px 20px 40px;
+    margin-top: 40px;
+    font-family: "Inter", sans-serif;
+}
+
+.contact-wrapper {
+    width: 80vw;
+    max-width: 50rem;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.contact-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.contact-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 600;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.contact-subtitle {
+    font-size: 15px;
+    font-weight: 300;
+    color: rgb(180, 180, 180);
+    max-width: 400px;
+    line-height: 1.5;
+}
+
+.contact-email btn {
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 400;
+    color: white;
+    border: 1px solid rgb(100, 100, 100);
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.2 ease, color 0.2 ease;
+}
+
+.contact-email.btn:hover {
+    background-color: white;
+    color: black;
+    border-color: white;
+}
+
+.contact-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-top: 24px;
+    border-top: 1px solid rgb(50, 50, 50);
+}
+
+.footer-brand {
+    font-family: "Instrument Serif", serif;
+    font-style: italic;
+    font-size: 22px;
+    color: white;
+}
+
+.social-links {
+    display: flex;
+    gap: 24px;
+}
+
+.social-link {
+    font-size: 13px;
+    font-weight: 300;
+    color: rgb(180, 180, 180);
+    text-decoration: none;
+    transition: color 0.2 ease;
+}
+
+.social-link:hover {
+    color: white;
+}
+
+@media (max-width: 650px) {
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+}
